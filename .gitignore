@@ -1,3 +1,7 @@
 site/
 .venv/
 soluciones_privadas/
+
+# Material privado del examen
+docs/examen/
+docs/recursos/Examen_Esqueleto.kt
