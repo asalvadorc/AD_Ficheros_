@@ -7,7 +7,8 @@ title: "AD - Ficheros"
 <div class="portada-banner" markdown>
 # Acceso a Datos - Ficheros
 
-![Kotlin y sistema de ficheros](portada.png){.portada-inicio}
+![Kotlin y sistema de ficheros con Spring](portada.png){.portada-inicio}
+
 </div>
 
 
